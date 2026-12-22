@@ -1,14 +1,11 @@
-import React from 'react'
+import { useState } from 'react'
 
 const MyButton = () => {
+  const [click, setClick] = useState(0)
 
-    const handleClick = () => {
-        let click = 0;
-        
-        // alert("Button Clicked");
-        click++ ; 
-        console.log(`Button clicked ${click} times`);
-    }
+  const handleClick = () => {
+    setClick((count) => count + 1)
+  }
   return (
     <div>
       <p>Click on the button</p>

@@ -1,5 +1,3 @@
-import React from "react";
-
 const Product = ({ title, thumbnail, price, rating, description }) => {
   return (
     <div className="max-w-sm rounded-xl border border-gray-200 bg-white p-4 text-left shadow-sm transition hover:shadow-md dark:border-gray-700 dark:bg-gray-800">

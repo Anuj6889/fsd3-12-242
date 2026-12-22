@@ -1,10 +1,17 @@
-import { mkdir , rm } from "fs/promises";
+const { rm } = require("fs/promises");
 
-// create recursive directory 
-// await mkdir("uploads/resume" , {recursive: true});
+async function main() {
+    // create recursive directory
+    // await mkdir("uploads/resume" , {recursive: true});
 
-//create single directory
-// await mkdir("uploads/images");
+    //create single directory
+    // await mkdir("uploads/images");
 
-// remove directory 
-await rm("uploads", {recursive:true}); 
+    // remove directory
+    await rm("uploads", {recursive:true});
+}
+
+main().catch((error) => {
+    console.error(error);
+    process.exitCode = 1;
+});
